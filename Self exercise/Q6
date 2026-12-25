@@ -1,0 +1,12 @@
+<?php
+
+$height = 5.8;
+
+if ($height >= 5.5) {
+    echo "You are Tall";
+}
+else {
+    echo "You are Short";
+}
+
+?>

@@ -1,0 +1,13 @@
+<?php
+
+$num1 = 50;
+$num2 = 30;
+
+if ($num1 > $num2) {
+    echo "$num1 is maximum";
+} 
+else {
+    echo "$num2 is maximum";
+}
+
+?>

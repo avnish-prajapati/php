@@ -1,0 +1,15 @@
+<?php
+
+$num = -10;
+
+if ($num > 0) {
+    echo "Number is Positive";
+}
+else if ($num < 0) {
+    echo "Number is Negative";
+}
+else {
+    echo "Number is Zero";
+}
+
+?>

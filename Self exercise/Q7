@@ -1,0 +1,18 @@
+<?php
+
+$purchase = 500;
+$selling = 700;
+
+if ($selling > $purchase) {
+    $profit = $selling - $purchase;
+    echo "You have Profit of $profit";
+}
+else if ($purchase > $selling) {
+    $loss = $purchase - $selling;
+    echo "You have Loss of $loss";
+}
+else {
+    echo "No Profit No Loss";
+}
+
+?>

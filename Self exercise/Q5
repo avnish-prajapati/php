@@ -1,0 +1,12 @@
+<?php
+
+$weight = 65;
+
+if ($weight >= 50 && $weight <= 80) {
+    echo "Your weight is within the example range";
+}
+else {
+    echo "Your weight is outside the example range";
+}
+
+?>
